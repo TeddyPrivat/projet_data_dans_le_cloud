@@ -1,4 +1,4 @@
-# Compteurs d'eau de Rennes Métropole : ETL, classification et typologie
+# Compteurs d'eau de Rennes Métropole : ETL, classification et clustering par typologie
 
 Projet de bout en bout autour du jeu de données ouvert des compteurs d'eau de Rennes Métropole : récupération via API, nettoyage, stockage dans MongoDB (Atlas), analyse par machine learning, visualisation avec Metabase et conteneurisation avec Docker.
 
